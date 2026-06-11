@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Extra Challenge - Dynamic Grid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Project Team Dashboard:  Extra Challenges in JVR </h1>
+
+    <div class="controls-panel">
+        <div class="control-group">
+            <label for="columnCountInput">Grid Columns:</label>
+            <button type="button" class="control-button" onclick="changeColumnCount(-1)">-</button>
+            <input type="number" id="columnCountInput" value="3" min="1" max="12" onchange="updateGridColumns(this.value)">
+            <button type="button" class="control-button" onclick="changeColumnCount(1)">+</button>
+        </div>
+        <div class="control-group">
+            <button type="button" onclick="addColumn()">Add Column</button>
+            <button type="button" class="btn-danger" onclick="removeColumn()">Remove Column</button>
+        </div>
+        <small>💡 Tip: Drag and drop columns or use the order fields inside them to rearrange the layout.</small>
+    </div>
+
+    <div class="grid-container" id="gridContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
